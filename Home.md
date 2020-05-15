@@ -6,5 +6,6 @@
 
 # OTA Test Image
 
-- [switch-2.0-ota.bin](ota_image/switch-2.0-ota.bin)
+- ESP32S2: [switch-2.0-ota.bin](ota_images/esp32s2/switch-2.0-ota.bin)
+- ESP32: [switch-2.0-ota.bin](ota_images/esp32/switch-2.0-ota.bin)
 
